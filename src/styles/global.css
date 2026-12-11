@@ -203,7 +203,7 @@ header.scrolled nav {
 
 /* ---------- sections ---------- */
 .section {
-  padding: 95px 0;
+  padding: 80px 0;
 }
 .section-head {
   text-align: center;
@@ -282,7 +282,7 @@ header.scrolled nav {
   font-size: 14px;
 }
 .feature {
-  background: var(--soft);
+  background: #fff;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 55px;
@@ -510,7 +510,7 @@ header.scrolled nav {
     grid-template-rows: 150px 150px;
   }
   .section {
-    padding: 70px 0;
+    padding: 56px 0;
   }
 }
 @media (max-width: 480px) {
@@ -1110,11 +1110,6 @@ header .btn.nav-cta:hover {
   color: var(--gold2);
 }
 
-/* Gallery above is also white and already has bottom padding, so FAQ doesn't need its own top gap. */
-.section.faq {
-  padding-top: 0;
-}
-
 /* ---------- footer social icons (brand colours) ---------- */
 .footer-socials {
   display: flex;
@@ -1171,4 +1166,27 @@ header .btn.nav-cta:hover {
   width: 28px;
   height: 2px;
   background: var(--gold);
+}
+
+/* "MONISH HAIR SOLUTION" is a long name: scale it down so it fits next to the menu button. */
+@media (max-width: 800px) {
+  .brand {
+    font-size: 21px;
+  }
+}
+@media (max-width: 480px) {
+  .brand {
+    font-size: 17px;
+    letter-spacing: 0.5px;
+  }
+  .brand small {
+    letter-spacing: 2.5px;
+    font-size: 9px;
+  }
+}
+
+/* Section rhythm: backgrounds alternate white / tint / white / tint ... so no two neighbours
+   share a colour (which doubled the visible gap) and every section uses the same padding. */
+#gallery {
+  background: var(--soft);
 }

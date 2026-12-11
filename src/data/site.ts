@@ -140,10 +140,10 @@ export const quickLinks = [
 export const credit = { name: 'Infiniq Technologies', url: 'https://www.infiniq.tech/' } as const
 
 export const about = {
-  eyebrow: 'About Monish Saloon',
+  eyebrow: 'About Monish Hair Solution',
   title: 'Your grooming and hair solution studio in Ayodhya.',
   paragraphs: [
-    "Monish Saloon is a men's grooming studio in Ayodhya (Faizabad), offering haircuts and styling, beard grooming, facials, hair colour and hair spa — along with specialised hair solutions.",
+    "Monish Hair Solution is a men's grooming studio in Ayodhya (Faizabad), offering haircuts and styling, beard grooming, facials, hair colour and hair spa — along with specialised hair solutions.",
     'If you are dealing with hair loss, we help with non-surgical hair replacement, hair patches, wigs, hair loss prevention and restoration, starting with an honest one-to-one consultation.',
   ],
   points: [
@@ -154,7 +154,7 @@ export const about = {
   ],
   image: {
     src: unsplash('1622286342621-4bd786c2447c', 1000),
-    alt: 'Beard grooming at Monish Saloon',
+    alt: 'Beard grooming at Monish Hair Solution',
   },
 } as const
 

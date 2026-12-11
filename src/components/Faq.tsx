@@ -7,7 +7,7 @@ export function Faq() {
     <section className="section faq" id="faq">
       <div className="wrap">
         <SectionHead eyebrow="Questions" title="Frequently asked questions.">
-          Quick answers about booking, services and visiting Monish Saloon.
+          Quick answers about booking, services and visiting Monish Hair Solution.
         </SectionHead>
         <RevealGroup className="faq-list" gap={0.08}>
           {faqs.map((f) => (

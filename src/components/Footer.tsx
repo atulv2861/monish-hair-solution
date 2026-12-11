@@ -41,7 +41,7 @@ export function Footer() {
         <RevealItem>
           <Brand />
           <p className="footer-about">
-            <strong>Monish Saloon</strong> — {salonInfo.about}
+            <strong>Monish Hair Solution</strong> — {salonInfo.about}
           </p>
           <a
             className="btn footer-cta"
@@ -109,7 +109,7 @@ export function Footer() {
       </RevealGroup>
       <div className="footer-bottom">
         <div className="wrap footer-bottom-row">
-          <span>© {YEAR} Monish Saloon, Ayodhya. All rights reserved.</span>
+          <span>© {YEAR} Monish Hair Solution, Ayodhya. All rights reserved.</span>
           <span>
             Design &amp; Developed by{' '}
             <a href={credit.url} target="_blank" rel="noopener noreferrer">

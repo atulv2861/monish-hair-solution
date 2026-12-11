@@ -1,6 +1,6 @@
 ---
 name: saloon-motion
-description: Use when adding, changing or debugging any animation, scroll effect, hover effect or transition in the Monish Saloon site. Enforces the shared motion presets, performance rules and reduced-motion support.
+description: Use when adding, changing or debugging any animation, scroll effect, hover effect or transition in the Monish Hair Solution site. Enforces the shared motion presets, performance rules and reduced-motion support.
 ---
 
 # Saloon motion system

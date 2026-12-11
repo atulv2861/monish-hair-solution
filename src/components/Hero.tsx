@@ -73,7 +73,7 @@ export function Hero() {
         </h1>
         <motion.p variants={fadeUp}>
           More than a haircut — it's your style statement. Premium grooming, expert hair solutions
-          and a refined salon experience at Monish Saloon.
+          and a refined salon experience at Monish Hair Solution.
         </motion.p>
         <motion.div className="actions" variants={fadeUp}>
           <motion.a

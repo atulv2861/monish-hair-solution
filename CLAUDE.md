@@ -1,4 +1,4 @@
-# Monish Saloon — website
+# Monish Hair Solution — website
 
 Marketing + WhatsApp-booking site for a men's grooming salon in Ayodhya.
 Stack: Vite · React 19 · TypeScript (strict-ish, `erasableSyntaxOnly`) · `motion` (motion/react) · oxlint · Prettier · Vitest + Testing Library.

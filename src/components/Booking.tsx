@@ -51,7 +51,7 @@ export function Booking() {
           <h2>Book your appointment.</h2>
           <p>
             Choose your service and preferred time. Submit the form to send your appointment request
-            directly to Monish Saloon on WhatsApp.
+            directly to Monish Hair Solution on WhatsApp.
           </p>
           <p className="gold">Ayodhya, Uttar Pradesh</p>
         </Reveal>

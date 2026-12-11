@@ -14,7 +14,7 @@ export function isValidWhatsAppNumber(value: string | undefined): value is strin
 
 export function buildBookingMessage(d: BookingDetails): string {
   return [
-    'Hello Monish Saloon! I would like to request an appointment.',
+    'Hello Monish Hair Solution! I would like to request an appointment.',
     '',
     `Name: ${d.name.trim()}`,
     `Mobile: ${d.phone.trim()}`,
@@ -37,7 +37,8 @@ export function todayLocalISO(now: Date = new Date()): string {
   return local.toISOString().split('T')[0]
 }
 
-export const GENERIC_BOOKING_MESSAGE = 'Hello Monish Saloon! I would like to book an appointment.'
+export const GENERIC_BOOKING_MESSAGE =
+  'Hello Monish Hair Solution! I would like to book an appointment.'
 
 /** wa.me link for "WhatsApp Booking" buttons, or null while no valid number is configured. */
 export function whatsappBookingUrl(number: string | undefined): string | null {

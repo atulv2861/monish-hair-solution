@@ -6,7 +6,7 @@ import { ease } from '../animation/presets'
 export function Brand() {
   return (
     <a className="brand" href="#home">
-      MONISH <span className="gold">SALOON</span>
+      MONISH <span className="gold">HAIR SOLUTION</span>
       <small>MEN'S GROOMING STUDIO</small>
     </a>
   )

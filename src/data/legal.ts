@@ -7,18 +7,18 @@ export interface LegalDoc {
 
 const UPDATED = '12 December 2026'
 const CONTACT =
-  'Monish Saloon, Beside LIC Office, Awadhpuri Colony, Beniganj, Faizabad (Ayodhya), Uttar Pradesh 224001. You can also message us on WhatsApp using the booking buttons on this website.'
+  'Monish Hair Solution, Beside LIC Office, Awadhpuri Colony, Beniganj, Faizabad (Ayodhya), Uttar Pradesh 224001. You can also message us on WhatsApp using the booking buttons on this website.'
 
 export const privacy: LegalDoc = {
   title: 'Privacy Policy',
   updated: UPDATED,
   intro:
-    'This policy explains what information this website collects when you request an appointment with Monish Saloon, how it is used, and the choices you have.',
+    'This policy explains what information this website collects when you request an appointment with Monish Hair Solution, how it is used, and the choices you have.',
   sections: [
     {
       heading: 'Who we are',
       body: [
-        'Monish Saloon is a men’s grooming and hair solutions studio in Ayodhya (Faizabad), Uttar Pradesh. In this policy, “we”, “us” and “our” mean Monish Saloon.',
+        'Monish Hair Solution is a men’s grooming and hair solutions studio in Ayodhya (Faizabad), Uttar Pradesh. In this policy, “we”, “us” and “our” mean Monish Hair Solution.',
       ],
     },
     {
@@ -85,7 +85,7 @@ export const terms: LegalDoc = {
     {
       heading: 'About this website',
       body: [
-        'This website provides information about Monish Saloon’s services and lets you send an appointment request. It is for general information and does not create a contract by itself.',
+        'This website provides information about Monish Hair Solution’s services and lets you send an appointment request. It is for general information and does not create a contract by itself.',
       ],
     },
     {
@@ -111,7 +111,7 @@ export const terms: LegalDoc = {
     {
       heading: 'Intellectual property',
       body: [
-        'The design, text and branding of this website belong to Monish Saloon or its licensors. Photographs may be sample images supplied by third parties. You may not copy or reuse them without permission.',
+        'The design, text and branding of this website belong to Monish Hair Solution or its licensors. Photographs may be sample images supplied by third parties. You may not copy or reuse them without permission.',
       ],
     },
     {
@@ -124,7 +124,7 @@ export const terms: LegalDoc = {
       heading: 'Disclaimer and liability',
       body: [
         'The website is provided “as is”. We try to keep information accurate and up to date but do not guarantee it is always complete or error-free.',
-        'To the extent permitted by law, Monish Saloon is not liable for losses arising from your use of the website or from reliance on the information on it.',
+        'To the extent permitted by law, Monish Hair Solution is not liable for losses arising from your use of the website or from reliance on the information on it.',
       ],
     },
     {
