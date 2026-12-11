@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }],
+    "react/jsx-no-target-blank": "error",
+    "eqeqeq": "error",
+    "no-alert": "error",
+    "no-debugger": "error",
+    "no-eval": "error",
+    "no-console": "warn",
+    "no-restricted-imports": [
+      "error",
+      {
+        "paths": [
+          {
+            "name": "framer-motion",
+            "message": "Import from 'motion/react' instead (single animation library)."
+          }
+        ]
+      }
+    ]
+  }
+}
