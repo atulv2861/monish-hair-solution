@@ -75,9 +75,9 @@ export function Footer() {
         <Column title="Contact">
           <ul className="footer-list with-icons">
             {salonInfo.phones.map((n) => (
-              <li key={n}>
+              <li key={n.tel}>
                 <Icon d={PHONE} />
-                <span>{n}</span>
+                <a href={`tel:${n.tel}`}>{n.display}</a>
               </li>
             ))}
             <li>

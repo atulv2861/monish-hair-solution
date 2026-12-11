@@ -1,4 +1,4 @@
-import { motion, useMotionValueEvent, useScroll, useSpring } from 'motion/react'
+import { motion, useMotionValueEvent, useScroll } from 'motion/react'
 import { useState } from 'react'
 import { navLinks } from '../data/site'
 import { ease } from '../animation/presets'
@@ -10,13 +10,6 @@ export function Brand() {
       <small>MEN'S GROOMING STUDIO</small>
     </a>
   )
-}
-
-/** Thin gold bar at the very top that fills as the page scrolls. */
-export function ScrollProgress() {
-  const { scrollYProgress } = useScroll()
-  const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 24, restDelta: 0.001 })
-  return <motion.div className="progress" style={{ scaleX }} aria-hidden="true" />
 }
 
 export function Header() {

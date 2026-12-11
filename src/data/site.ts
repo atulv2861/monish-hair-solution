@@ -92,8 +92,8 @@ export const timeSlots = [
   '6:00 PM – 8:00 PM',
 ] as const
 
-// DUMMY numbers for layout only — replace with the salon's real numbers. Not linked anywhere.
-const DUMMY_PHONES = ['+91 00000 00000', '+91 00000 11111'] as const
+/** Salon phone numbers: `display` is shown on the page, `tel` is the dial link (E.164). */
+const PHONES = [{ display: '+91 93365 69912', tel: '+919336569912' }] as const
 
 export const contactCards = [
   {
@@ -107,7 +107,7 @@ export const contactCards = [
   {
     label: 'Call / WhatsApp',
     title: 'Get in touch',
-    lines: [...DUMMY_PHONES, 'Or book on WhatsApp using the form above.'],
+    lines: [...PHONES.map((p) => p.display), 'Or book on WhatsApp using the form above.'],
   },
   {
     label: 'Opening hours',
@@ -124,7 +124,7 @@ export const salonInfo = {
     'Premium grooming, expert hair solutions and a refined salon experience for men in Ayodhya. Precision, style and confidence in every visit.',
   address:
     'Beside LIC Office, Awadhpuri Colony, Beniganj, Faizabad (Ayodhya), Uttar Pradesh 224001',
-  phones: DUMMY_PHONES,
+  phones: PHONES,
   hours: 'Open daily · Closes 9 PM',
   footerBg: unsplash('1599351431202-1e0f0137899a', 1600),
 } as const

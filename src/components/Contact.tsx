@@ -4,6 +4,9 @@ import { spring } from '../animation/presets'
 import { contactCards } from '../data/site'
 import { SectionHead } from './SectionHead'
 
+/** Dial link for a displayed phone number ("+91 93365 69912" -> "+919336569912"), else null. */
+const phoneTel = (line: string) => (/^\+\d[\d ]+$/.test(line) ? line.replace(/ /g, '') : null)
+
 export function Contact() {
   return (
     <section className="section" id="contact">
@@ -21,7 +24,7 @@ export function Contact() {
                   {c.lines.map((line, i) => (
                     <span key={line}>
                       {i > 0 && <br />}
-                      {line}
+                      {phoneTel(line) ? <a href={`tel:${phoneTel(line)}`}>{line}</a> : line}
                     </span>
                   ))}
                 </p>

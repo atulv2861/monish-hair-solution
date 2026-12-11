@@ -4,7 +4,7 @@ import { legalDocs } from './data/legal-docs'
 import { useRoute } from './lib/route'
 import { About } from './components/About'
 import { Booking } from './components/Booking'
-import { Header, ScrollProgress } from './components/Chrome'
+import { Header } from './components/Chrome'
 import { Contact } from './components/Contact'
 import { Faq } from './components/Faq'
 import { Feature } from './components/Feature'
@@ -33,7 +33,6 @@ export default function App() {
     // reducedMotion="user": honours the OS "reduce motion" setting by disabling
     // transform/layout animations app-wide. Do not remove.
     <MotionConfig reducedMotion="user">
-      <ScrollProgress />
       <Header />
       {route === 'home' ? (
         <main>

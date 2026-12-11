@@ -53,14 +53,6 @@ img {
 }
 
 /* ---------- chrome ---------- */
-.progress {
-  position: fixed;
-  inset: 0 0 auto 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--gold), var(--gold2));
-  transform-origin: 0 50%;
-  z-index: 50;
-}
 header {
   position: sticky;
   top: 0;
@@ -674,9 +666,6 @@ header .btn.nav-cta:hover {
   border-radius: 3px;
   border-color: transparent;
 }
-.progress {
-  background: var(--gold);
-}
 :focus-visible {
   outline-color: var(--gold2);
 }
@@ -1168,4 +1157,18 @@ header .btn.nav-cta:hover {
 }
 .brand-linkedin {
   background: #0a66c2;
+}
+
+/* Feature eyebrow: the mustard gold was low-contrast on the pale green background. */
+.feature .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--green);
+}
+.feature .eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 2px;
+  background: var(--gold);
 }
