@@ -1,4 +1,4 @@
-﻿# Monish Hair Solution
+# Monish Hair Solution
 
 React + Vite site with scroll/hover motion (motion/react).
 
