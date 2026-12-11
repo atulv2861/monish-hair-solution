@@ -25,7 +25,7 @@ describe('App', () => {
     )
   })
 
-  it('shows an inline message (no alert) when WhatsApp is not configured', async () => {
+  it('opens WhatsApp with the booking details when the form is submitted', async () => {
     const open = vi.spyOn(window, 'open').mockImplementation(() => null)
     render(<App />)
     await userEvent.type(screen.getByLabelText(/your name/i), 'Ravi')
@@ -34,8 +34,12 @@ describe('App', () => {
     await userEvent.type(screen.getByLabelText(/preferred date/i), '2099-01-01')
     await userEvent.selectOptions(screen.getByLabelText(/preferred time/i), '10:00 AM – 12:00 PM')
     await userEvent.click(screen.getByRole('button', { name: /send booking request/i }))
-    expect(await screen.findByRole('status')).toHaveTextContent(/VITE_WHATSAPP_NUMBER/)
-    expect(open).not.toHaveBeenCalled()
+    expect(await screen.findByRole('status')).toHaveTextContent(/Opening WhatsApp/)
+    expect(open).toHaveBeenCalledTimes(1)
+    const [url, target] = open.mock.calls[0]
+    expect(String(url)).toMatch(/^https:\/\/wa\.me\/919336569912\?text=/)
+    expect(String(url)).toContain(encodeURIComponent('Name: Ravi'))
+    expect(target).toBe('_blank')
   })
 
   it('shows the privacy policy and terms pages from the hash route', () => {

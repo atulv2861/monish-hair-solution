@@ -19,7 +19,7 @@ Stack: Vite · React 19 · TypeScript (strict-ish, `erasableSyntaxOnly`) · `mot
 3. **Only animate `transform`, `opacity`, `clip-path`.** Never width/height/top/left/margin (causes layout jank).
 4. **Respect reduced motion.** `<MotionConfig reducedMotion="user">` in `App.tsx` must stay; any CSS animation needs a `prefers-reduced-motion` opt-out in `global.css`.
 5. **Import from `motion/react` only** — never `framer-motion` (lint-enforced).
-6. **No secrets or phone numbers in source.** The WhatsApp number comes from `VITE_WHATSAPP_NUMBER` (`.env.local`, git-ignored). Never read, print or commit `.env*` files other than `.env.example`.
+6. **No secrets in source.** There are no env vars: the salon WhatsApp/phone numbers are public contact details, hard-coded in `src/data/site.ts` (`whatsappNumber`, `PHONES`). Never read, print or commit `.env*` files.
 7. **No `alert()/confirm()/prompt()`, `eval`, `dangerouslySetInnerHTML`.** Surface errors inline (see `Booking.tsx` status region).
 8. **User input goes into the WhatsApp URL only through `src/lib/whatsapp.ts`** (single `encodeURIComponent`). Add a test when changing it.
 9. **Content lives in `src/data/site.ts`**, not hard-coded in components. Prices/address/hours there are placeholders from the client's original HTML — don't invent real values; flag them.
@@ -40,6 +40,5 @@ src/
 
 ## Open items for the owner
 
-- Real WhatsApp number → `.env.local`.
 - Real address, phone, opening hours, prices (Contact cards + pricing note in `site.ts`).
 - Replace Unsplash sample photos with the salon's own (`images` in `site.ts`).

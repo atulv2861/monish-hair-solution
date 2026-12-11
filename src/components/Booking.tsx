@@ -21,7 +21,7 @@ export function Booking() {
     if (!isValidWhatsAppNumber(whatsappNumber)) {
       setStatus({
         kind: 'error',
-        text: 'Online booking is not active yet. Please set VITE_WHATSAPP_NUMBER (see .env.example).',
+        text: 'Online booking is not available right now. Please call the salon to book.',
       })
       return
     }

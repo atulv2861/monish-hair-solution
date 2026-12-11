@@ -116,8 +116,8 @@ export const contactCards = [
   },
 ] as const
 
-/** Digits only, with country code, e.g. 919876543210. Set via VITE_WHATSAPP_NUMBER. */
-export const whatsappNumber: string | undefined = import.meta.env.VITE_WHATSAPP_NUMBER
+/** Salon WhatsApp number: country code + number, digits only. Public by nature (it appears in every wa.me link). */
+export const whatsappNumber = '919336569912'
 
 export const salonInfo = {
   about:
